@@ -11,3 +11,51 @@ body {
 [data-sim-target].sim-cvd { filter: url(#deutan); }
 [data-sim-target].sim-key,
 [data-sim-target].sim-key * { cursor: none !important; }
+
+.site-footer {
+  margin-top: 4rem;
+  padding: 2rem 1.5rem;
+  border-top: 2px solid currentColor;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.footer-zotero {
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.5rem;
+  border-left: 4px solid currentColor;
+  background: rgba(128, 128, 128, 0.08);
+  border-radius: 4px;
+}
+
+.footer-zotero p {
+  margin: 0;
+}
+
+.footer-zotero a {
+  font-weight: 700;
+  display: inline-block;
+  margin-left: 0.35rem;
+}
+
+.footer-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 2rem;
+  font-size: 0.875rem;
+  opacity: 0.9;
+}
+
+.footer-meta p {
+  margin: 0;
+}
+
+.footer-badge {
+  margin-top: 1rem;
+}
+
+.site-footer a:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}
