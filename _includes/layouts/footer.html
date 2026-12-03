@@ -1,7 +1,45 @@
-<footer>
-  <p>Site last built: {{ page.date.toISOString() }}</p>
-<a href="https://www.aihonestybadge.com" target="_blank"
- rel="noopener"><img 
- src="https://www.aihonestybadge.com/badges/ai-assisted-small.svg" 
- alt="AI Assisted" height="20"></a>
+<footer class="site-footer">
+  <div class="footer-zotero">
+    <p>
+      Want to explore the research behind this guide?
+      <a href="https://www.zotero.org/groups/6650815/ethical_web_design__accessibility_standards/library" target="_blank" rel="noopener noreferrer">
+        Explore the Full Zotero Research Library →
+      </a>
+    </p>
+  </div>
+
+  <div class="footer-meta">
+    <p>
+      Ethical Web Design &amp; Accessibility Standards &copy; 2026 by Megan Litz is licensed under
+      <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a>.
+    </p>
+    <p class="footer-updated">
+      Page last updated:
+      <time class="fmt-date" datetime="{{ build.timestamp }}">{{ build.timestamp }}</time>
+    </p>
+  </div>
+
+  <is-land on:visible>
+    <template data-island>
+      <script type="module">
+        const fmt = new Intl.DateTimeFormat(undefined, {
+          dateStyle: "medium",
+          timeStyle: "short"
+        });
+        document.querySelectorAll("time.fmt-date").forEach((el) => {
+          el.textContent = fmt.format(new Date(el.getAttribute("datetime")));
+        });
+      </script>
+    </template>
+  </is-land>
+
+  <div class="footer-badge">
+    <a href="https://www.aihonestybadge.com" target="_blank" rel="noopener noreferrer">
+      <img
+        src="https://www.aihonestybadge.com/badges/ai-assisted-small.svg"
+        alt="AI Assisted"
+        height="20"
+      />
+    </a>
+  </div>
 </footer>
