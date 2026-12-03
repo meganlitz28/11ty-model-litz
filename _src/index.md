@@ -1,5 +1,5 @@
 ---
-title: Tech Issue Resource Guide
+title: Ethical Web Design & Accessibility Standards
 layout: base.njk
 ---
 

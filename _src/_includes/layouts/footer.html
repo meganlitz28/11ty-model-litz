@@ -1,5 +1,38 @@
 <footer>
 
+<is-land on:visible>
+  <template data-island>
+    <script type="module">
+      const fmt = new Intl.DateTimeFormat(undefined, {
+        dataStyle: "medium",
+        timeStyle: "short"
+      })
+      document.querySelectorAll("time.fmt-date").forEach((el) => {
+          el.textContent = fmt.format(new Date(el.getAttribute("datetime")));
+        });
+    </script>
+  </template>
+</is-land>
+
+
+
+
+
+
+
+
+<div class="footer-zotero">
+    <p>
+      Want to explore the research behind this guide?
+      <a href="https://www.zotero.org/YOUR_USERNAME/library" target="_blank" rel="noopener noreferrer">
+        Explore the Full Zotero Research Library →
+      </a>
+    </p>
+  </div>
+
+
+
+
   <p>
     Ethical Web Design &amp; Accessibility Standards &copy; 2026 by Megan Litz is licensed under 
     <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.
