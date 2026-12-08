@@ -57,16 +57,54 @@
 
 
 
+</div>
+<footer class="site-footer">
+  <div class="footer-zotero">
+    <p>
+      Want to explore the research behind this guide?
+      <a href="https://www.zotero.org/groups/6650815/ethical_web_design__accessibility_standards/library" target="_blank" rel="noopener noreferrer">
+        Explore the Full Zotero Research Library →
+      </a>
+    </p>
+  </div>
 
- <footer>
-  <p>Page last updated: 11/18/2026</p>
-  <p>
-    <a href="https://www.aihonestybadge.com/ai-assisted-badge" title="AI helped with the content and development of this site">
+  <div class="footer-meta">
+    <p>
+      Ethical Web Design &amp; Accessibility Standards &copy; 2026 by Megan Litz is licensed under
+      <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a>.
+    </p>
+    <p class="footer-updated">
+      Page last updated:
+      <time class="fmt-date" datetime=""></time>
+    </p>
+  </div>
+
+  <is-land on:visible>
+    <template data-island>
+      <script type="module">
+        const fmt = new Intl.DateTimeFormat(undefined, {
+          dateStyle: "medium",
+          timeStyle: "short"
+        });
+        document.querySelectorAll("time.fmt-date").forEach((el) => {
+          el.textContent = fmt.format(new Date(el.getAttribute("datetime")));
+        });
+      </script>
+    </template>
+  </is-land>
+
+  <div class="footer-badge">
+    <a href="https://www.aihonestybadge.com" target="_blank" rel="noopener noreferrer">
       <img src="https://www.aihonestybadge.com/badges/ai-assisted-small.svg" alt="AI Assisted badge">
     </a>
     This site is AI assisted. <a href="ai-use.html">How I used AI</a>
-  </p>
+  </div>
+  <div class="footer-right">
+    <p>
+      Page last updated: Nov 18, 2026 &middot;
+      Site last built: Dec 3, 2026
+    </p>
+  </div>
 </footer>
-</div>
 </body>
 </html>

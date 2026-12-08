@@ -59,3 +59,5 @@ body {
   outline: 3px solid currentColor;
   outline-offset: 3px;
 }
+
+.nav { display: flex; gap: 1.5rem; list-style: none; padding: 0; }

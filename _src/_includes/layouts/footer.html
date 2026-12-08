@@ -35,11 +35,14 @@
 
   <div class="footer-badge">
     <a href="https://www.aihonestybadge.com" target="_blank" rel="noopener noreferrer">
-      <img
-        src="https://www.aihonestybadge.com/badges/ai-assisted-small.svg"
-        alt="AI Assisted"
-        height="20"
-      />
+      <img src="https://www.aihonestybadge.com/badges/ai-assisted-small.svg" alt="AI Assisted badge">
     </a>
+    This site is AI assisted. <a href="ai-use.html">How I used AI</a>
+  </div>
+  <div class="footer-right">
+    <p>
+      Page last updated: {{ page.date | readableDate }} &middot;
+      Site last built: {{ buildTime | readableDate }}
+    </p>
   </div>
 </footer>

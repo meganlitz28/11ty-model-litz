@@ -10,6 +10,18 @@ module.exports = function (eleventyConfig) {
       sourcemap: true,
     });
   });
+  // Global timestamp for "Site last built"
+  eleventyConfig.addGlobalData("buildTime", () => new Date());
+
+  // Filter to format dates cleanly in Nunjucks
+  eleventyConfig.addFilter("readableDate", (dateObj) => {
+    if (!dateObj) return "";
+    return new Date(dateObj).toLocaleDateString("en-US", {
+      year: "numeric",
+      month: "short",
+      day: "numeric",
+    });
+  });
 
   eleventyConfig.addPassthroughCopy("_src/_includes/");
   eleventyConfig.addPassthroughCopy("_src/style.css");
