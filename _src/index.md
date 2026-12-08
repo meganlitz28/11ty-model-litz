@@ -7,6 +7,11 @@ layout: base.njk
 
 Most web design tutorials treat accessibility and ethical UX as a final compliance checklist—something you run through right before launch. This guide flips that script. Built for designers, developers, and everyday web users, it walks through **how interface choices either include or lock people out**, and why accessible, transparent design makes the web better for everyone.
 
+
+<figure class="hero-figure">
+<img src="img/News1.png" alt=" "> 
+</figure>
+
 ### How to Use This Guide
 Before you dive into the reading, try out the **"Experience this as"** bar at the top of the page. Switch between **Typical**, **Low vision**, **Red-green color blind**, and **Keyboard only** modes to feel firsthand how visual contrast, color cues, and focus states change the way a site works.
 

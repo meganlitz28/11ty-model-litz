@@ -21,7 +21,7 @@ layout: base.njk
   </section>
   <section class="topic" v-show="active === 'all' || active === 'photos'">
     <h3>Development</h3>
-    <img src="img/development.jpeg" alt="Describe this image">
+    <img src="img/development.jpeg" alt="web design graph with a hand touching it">
   </section>
   <section class="topic" v-show="active === 'all' || active === 'type'">
     <h3>Ethic Principle</h3>
