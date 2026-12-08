@@ -59,3 +59,14 @@ body {
   outline: 3px solid currentColor;
   outline-offset: 3px;
 }
+
+.hero-figure {
+  max-width: 40rem;
+  margin: 1.5rem auto;
+}
+
+.hero-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
