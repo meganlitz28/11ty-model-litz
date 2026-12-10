@@ -1,33 +1,52 @@
 ---
 title: Ethical Web Design & Accessibility Standards
 layout: base.njk
-permalink: guide.html
+permalink: zotero.html
 ---
-{% set sections = collections.section | sort(false, false, "data.order") %}
+<h2>Research behind this guide</h2>
 
-<main>
-  <h1>{{ title }}</h1>
+<p>
+  This guide draws on a public Zotero library I built while researching ethical web design and accessibility standards. The collection also covers the ethical use of AI in web design. The sources below are pulled directly from that library, so the list updates when I add new research.
+</p>
 
-  <nav aria-label="Guide sections">
-    <ul>
-    {% for section in sections %}
-      <li><a href="#{{ section.data.title | slugify }}">{{ section.data.title }}</a></li>
-    {% endfor %}
-    </ul>
-  </nav>
+<p>These sources come from the public Zotero group for this project.</p>
+<p id="zotero-status" aria-live="polite">Loading sources…</p>
+<ul id="zotero-list" class="zotero-list"></ul>
 
-  {% for section in sections %}
-  <section id="{{ section.data.title | slugify }}">
-    <h2>{{ section.data.title }}</h2>
-    {% if section.data.image %}
-    <figure>
-      <img src="{{ section.data.image }}" alt="{{ section.data.image_alt }}">
-      {% if section.data.image_credit %}
-      <figcaption>{{ section.data.image_credit | safe }}</figcaption>
-      {% endif %}
-    </figure>
-    {% endif %}
-    {{ section.templateContent | safe }}
-  </section>
-  {% endfor %}
-</main>
+<p>
+  <a href="https://www.zotero.org/groups/6650815/ethical_web_design__accessibility_standards/library" target="_blank" rel="noopener noreferrer">View the full library on Zotero</a>
+</p>
+
+<script type="module">
+  const status = document.getElementById("zotero-status");
+  const list = document.getElementById("zotero-list");
+  const url = "https://api.zotero.org/groups/6650815/items/top?format=json&limit=100&sort=date&direction=desc";
+
+  try {
+    const res = await fetch(url);
+    if (!res.ok) throw new Error(res.status);
+    const items = await res.json();
+    status.textContent = items.length + " sources from the Zotero library.";
+
+    for (const { data } of items) {
+      const li = document.createElement("li");
+      const title = data.title || "Untitled";
+      const meta = [data.creators?.[0]?.lastName, data.date?.slice(0, 4)]
+        .filter(Boolean)
+        .join(", ");
+
+      if (data.url) {
+        const a = document.createElement("a");
+        a.href = data.url;
+        a.textContent = title;
+        li.append(a);
+      } else {
+        li.append(title);
+      }
+      if (meta) li.append(" (" + meta + ")");
+      list.append(li);
+    }
+  } catch (err) {
+    status.textContent = "Couldn't load the sources right now. Use the link below to view the library on Zotero.";
+  }
+</script>

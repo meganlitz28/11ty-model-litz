@@ -70,3 +70,13 @@ body {
   width: 100%;
   height: auto;
 }
+
+.zotero-list {
+  max-width: 65ch;
+  padding-left: 1.25rem;
+  line-height: 1.6;
+}
+
+.zotero-list li {
+  margin-bottom: 0.5rem;
+}

@@ -15,9 +15,9 @@ Most web design tutorials treat accessibility and ethical UX as a final complian
 ### How to Use This Guide
 Before you dive into the reading, try out the **"Experience this as"** bar at the top of the page. Switch between **Typical**, **Low vision**, **Red-green color blind**, and **Keyboard only** modes to feel firsthand how visual contrast, color cues, and focus states change the way a site works.
 
-* **[Start the Guide →](/11ty-model-litz/guide/)** — Walk through the history of web accessibility standards, untangle common design myths (like whether accessibility limits creativity), and learn how to spot deceptive UI patterns.
-* **[Explore the Gallery →](/11ty-model-litz/gallery/)** — See annotated, side-by-side examples of real-world interface issues alongside ethical, accessible fixes.
-* **[Review AI Usage →](/11ty-model-litz/ai-usage/)** — Read a transparent breakdown of how AI tools assisted in drafting, coding, and testing this resource.
+* **[Start the Zotero Guide →](/11ty-model-litz/zotero.html)** — Walk through the history of web accessibility standards, untangle common design myths (like whether accessibility limits creativity), and learn how to spot deceptive UI patterns.
+
+* **[Review AI Usage →](/11ty-model-litz/ai-use.html)** — Read a transparent breakdown of how AI tools assisted in drafting, coding, and testing this resource.
 
 ---
 
