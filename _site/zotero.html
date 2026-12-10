@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <meta http-equiv="X-UA-Compatible" content="ie=edge">
+     <title>Ethical Web Design &amp; Accessibility Standards</title>
+     <link rel="stylesheet" href="style.css">
+     <script type="module" src="js/is-land.js"></script>
+     <script src="see-it.js" defer></script>
+</head>
+<body>
+<nav>
+<a href="index.html">Home </a>
+<a href="image.html">Gallery </a>
+<a href="guide.html">Zotero Sources</a>
+<a href="ai-use.html">AI Usage</a>
+</nav>
+<svg width="0" height="0" aria-hidden="true" focusable="false">
+  <filter id="deutan"><feColorMatrix type="matrix"
+    values="0.43 0.72 -.15 0 0  0.34 0.57 0.09 0 0  -.02 .03 1 0 0  0 0 0 1 0"/></filter>
+</svg>
+
+<fieldset class="experience-picker">
+  <legend>Experience this as</legend>
+  <label><input type="radio" name="sim" value="none" checked> Typical</label>
+  <label><input type="radio" name="sim" value="low"> Low vision</label>
+  <label><input type="radio" name="sim" value="cvd"> Red-green color blind</label>
+  <label><input type="radio" name="sim" value="key"> Keyboard only</label>
+  <p class="sim-note" id="sim-note" aria-live="polite" hidden>
+    Mouse hidden. Try pressing Tab to move around.
+  </p>
+</fieldset>
+
+<div data-sim-target>
+  <h1>Ethical Web Design &amp; Accessibility Standards</h1>
+  <h2>Research behind this guide</h2>
+
+<p>
+  This guide draws on a public Zotero library I built while researching ethical web design and accessibility standards. The collection also covers the ethical use of AI in web design. The sources below are pulled directly from that library, so the list updates when I add new research.
+</p>
+
+<p>These sources come from the public Zotero group for this project.</p>
+<p id="zotero-status" aria-live="polite">Loading sources…</p>
+<ul id="zotero-list" class="zotero-list"></ul>
+
+<p>
+  <a href="https://www.zotero.org/groups/6650815/ethical_web_design__accessibility_standards/library" target="_blank" rel="noopener noreferrer">View the full library on Zotero</a>
+</p>
+
+<script type="module">
+  const status = document.getElementById("zotero-status");
+  const list = document.getElementById("zotero-list");
+  const url = "https://api.zotero.org/groups/6650815/items/top?format=json&limit=100&sort=date&direction=desc";
+
+  try {
+    const res = await fetch(url);
+    if (!res.ok) throw new Error(res.status);
+    const items = await res.json();
+    status.textContent = items.length + " sources from the Zotero library.";
+
+    for (const { data } of items) {
+      const li = document.createElement("li");
+      const title = data.title || "Untitled";
+      const meta = [data.creators?.[0]?.lastName, data.date?.slice(0, 4)]
+        .filter(Boolean)
+        .join(", ");
+
+      if (data.url) {
+        const a = document.createElement("a");
+        a.href = data.url;
+        a.textContent = title;
+        li.append(a);
+      } else {
+        li.append(title);
+      }
+      if (meta) li.append(" (" + meta + ")");
+      list.append(li);
+    }
+  } catch (err) {
+    status.textContent = "Couldn't load the sources right now. Use the link below to view the library on Zotero.";
+  }
+</script>
+
+
+</div>
+<footer class="site-footer">
+  <div class="footer-zotero">
+    <p>
+      Want to explore the research behind this guide?
+      <a href="https://www.zotero.org/groups/6650815/ethical_web_design__accessibility_standards/library" target="_blank" rel="noopener noreferrer">
+        Explore the Full Zotero Research Library →
+      </a>
+    </p>
+  </div>
+
+  <div class="footer-meta">
+    <p>
+      Ethical Web Design &amp; Accessibility Standards &copy; 2026 by Megan Litz is licensed under
+      <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a>.
+    </p>
+    
+  </div>
+
+  <is-land on:visible>
+    <template data-island>
+      <script type="module">
+        const fmt = new Intl.DateTimeFormat(undefined, {
+          dateStyle: "medium",
+          timeStyle: "short"
+        });
+        document.querySelectorAll("time.fmt-date").forEach((el) => {
+          el.textContent = fmt.format(new Date(el.getAttribute("datetime")));
+        });
+      </script>
+    </template>
+  </is-land>
+
+  <div class="footer-badge">
+    <a href="https://www.aihonestybadge.com" target="_blank" rel="noopener noreferrer">
+      <img src="https://www.aihonestybadge.com/badges/ai-assisted-small.svg" alt="AI Assisted badge">
+    </a>
+    This site is AI assisted. <a href="ai-use.html">How I used AI</a>
+  </div>
+  <div class="footer-right">
+    <p>
+      Page last updated: Nov 5, 2026 &middot;
+      Site last built: Dec 10, 2026
+    </p>
+  </div>
+</footer>
+</body>
+</html>
