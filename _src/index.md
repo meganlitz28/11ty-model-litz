@@ -9,7 +9,7 @@ I built this guide because most web design tutorials treat accessibility and eth
 
 
 <figure class="hero-figure">
-<img src="img/News1.png" alt=" "> 
+<img src="img/News1.png" alt="Colorful illustration of a computer showing people with different abilities, including wheelchair users, surrounded by accessibility icons like an eye, a speaker, a keyboard, and a phone."> 
 </figure>
 
 ### How to Use This Guide

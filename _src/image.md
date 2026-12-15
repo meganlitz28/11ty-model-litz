@@ -25,7 +25,7 @@ layout: base.njk
   </section>
   <section class="topic" v-show="active === 'all' || active === 'type'">
     <h3>Ethic Principle</h3>
-    <img src="img/ai-ethics-principles.webp" alt="Describe this image">
+    <img src="img/ai-ethics-principles.webp" alt="Diagram of a brain labeled AI at the center, ringed by six circles for transparency, accountability, fairness, inclusion, and ethical principle, plus one unlabeled circle with a magnifying glass.">
   </section>
 </div>
 
