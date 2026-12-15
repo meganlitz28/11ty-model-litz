@@ -26,7 +26,7 @@ Before you read on, use the "Experience this as" bar at the top of the page to v
 
 
 <h3>Try a Small Interactive Demo</h3>
-<p>This counter is a short vanilla JavaScript example. Select the button to add five to the count. It works with a mouse, touch, or the keyboard (Tab to the button, then press Enter or Space).</p>
+<p>This counter is a short vanilla JavaScript example. Select the button to add five to the count. It works with a mouse, touch, or the keyboard.</p>
 
 <is-land on:visible>
 
