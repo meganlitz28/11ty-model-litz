@@ -5,7 +5,7 @@ layout: base.njk
 
 ## Welcome to the Tech Issue Resource Guide
 
-Most web design tutorials treat accessibility and ethical UX as a final compliance checklist—something you run through right before launch. This guide flips that script. Built for designers, developers, and everyday web users, it walks through **how interface choices either include or lock people out**, and why accessible, transparent design makes the web better for everyone.
+I built this guide because most web design tutorials treat accessibility and ethical UX as a checklist to run through right before launch. I wanted to start there instead. Whether you design websites, build them, or just use them, I hope you'll see how interface choices **include some people and lock others out**, and why accessible, transparent design makes the web better for everyone.
 
 
 <figure class="hero-figure">
