@@ -15,7 +15,7 @@ I built this guide because most web design tutorials treat accessibility and eth
 ### How to Use This Guide
 Before you read on, use the "Experience this as" bar at the top of the page to view this site the way others might. Switch between **Typical, Low vision, Red-green color blind, and Keyboard only** to see how contrast, color cues, and focus states shape what a visitor can do.
 
-* **[Start the Zotero Guide →](/11ty-model-litz/zotero.html)** — W Explore the research behind this resource, drawn from my public Zotero library on ethical web design, accessibility standards, and the responsible use of AI in design. Use it to check my claims or keep reading on a topic that interests you.
+* **[Start the Zotero Guide →](/11ty-model-litz/zotero.html)** — Explore the research behind this resource, drawn from my public Zotero library on ethical web design, accessibility standards, and the responsible use of AI in design. Use it to check my claims or keep reading on a topic that interests you.
 
 * **[Review AI Usage →](/11ty-model-litz/ai-use.html)** — See how I used Claude and Gemini to build this site, what each tool helped with, and what I decided, wrote, and changed myself.
 
@@ -23,6 +23,10 @@ Before you read on, use the "Experience this as" bar at the top of the page to v
 
 ### Start With One Core Idea
 > **Accessibility isn't an edge case.** Whether someone is navigating with a screen reader, browsing in bright sunlight on a phone, or tabbing through a form without a mouse, clear structure and honest design remove friction for every visitor.
+
+
+<h3>Try a Small Interactive Demo</h3>
+<p>This counter is a short vanilla JavaScript example. Select the button to add five to the count. It works with a mouse, touch, or the keyboard (Tab to the button, then press Enter or Space).</p>
 
 <is-land on:visible>
 
